@@ -89,6 +89,7 @@ namespace CorpseDreamRando {
             InteropTag tag = obj.GetOrAddTag<InteropTag>();
             tag.Message = "RandoSupplementalMetadata";
             tag.Properties["ModSource"] = CorpseDreamRando.instance.GetName();
+            tag.Properties["PoolGroup"] = "Lore Tablets";
             return tag;
         }
     }
